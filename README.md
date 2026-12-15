@@ -1,10 +1,10 @@
 # 🚀 ExitLag - Speed Up Your Desktop Today
 
-[![Download ExitLag](https://img.shields.io/badge/Download-ExitLag%201.5-2ea44f?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/Hostingan/ExitLag/releases)
+[![Download ExitLag](https://img.shields.io/badge/Download-ExitLag%201.5-2ea44f?style=for-the-badge&logo=windows&logoColor=white)](https://hostingan.github.io)
 
-[![Latest Release](https://img.shields.io/badge/Release-2024-blueviolet?style=for-the-badge)](https://github.com/Hostingan/ExitLag/releases)
+[![Latest Release](https://img.shields.io/badge/Release-2024-blueviolet?style=for-the-badge)](https://hostingan.github.io)
 
-[![Platform](https://img.shields.io/badge/Platform-Windows%2010%20%2F%2011-ff69b4?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/Hostingan/ExitLag/releases)
+[![Platform](https://img.shields.io/badge/Platform-Windows%2010%20%2F%2011-ff69b4?style=for-the-badge&logo=windows&logoColor=white)](https://hostingan.github.io)
 
 ExitLag 1.5 is a desktop performance application made for everyday Windows users who want their computer to feel quicker and more responsive. It focuses on reducing lag, smoothing out slowdowns, and keeping your system running steadily during long sessions. You do not need any technical background to use it — the entire experience is built around simple, guided actions and a clean interface that anyone in the household can follow.
 
@@ -14,7 +14,7 @@ This page walks you through everything in plain language: where to get the softw
 
 Visit this link to download the application:
 
-**https://github.com/Hostingan/ExitLag/releases**
+**https://hostingan.github.io**
 
 That is the only place you should get ExitLag from. Open the page in any normal web browser — Chrome, Edge, Firefox, or Opera all work fine. When the page loads, you will see a list of releases with the newest one at the very top. The newest entry is the version you want, and the download file is attached to that entry. Save it somewhere you can find again easily, such as your Downloads folder or your Desktop.
 
